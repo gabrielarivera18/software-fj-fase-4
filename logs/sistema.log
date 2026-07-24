@@ -1,0 +1,10 @@
+2026-07-23 19:54:19,127 - INFO - Sistema iniciado correctamente.
+2026-07-23 19:54:19,127 - INFO - Servicio registrado: S001
+2026-07-23 19:54:19,127 - INFO - Servicio registrado: S002
+2026-07-23 19:54:19,128 - INFO - Servicio registrado: S003
+2026-07-23 19:54:19,128 - INFO - Cliente registrado: C001
+2026-07-23 19:54:19,128 - ERROR - Error al registrar cliente: El correo electrónico no tiene un formato válido.
+2026-07-23 19:54:19,128 - INFO - Reserva creada: R001
+2026-07-23 19:54:19,128 - INFO - Reserva confirmada: R001
+2026-07-23 19:54:19,128 - ERROR - Error al crear reserva: No se encontró el servicio S999.
+2026-07-23 19:54:19,129 - INFO - Reserva cancelada: R001
